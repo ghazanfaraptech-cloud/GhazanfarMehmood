@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MENU</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: rgb(201, 169, 152);
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px;
+            width: 90%;
+        }
+
+        header img {
+            margin-right: 120px;
+        }
+
+        #navbar {
+            display: flex;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        #navbar a {
+            text-decoration: none;
+            padding: 10px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: rgba(255, 255, 255, 0.829)
+        }
+
+        #navbar a:hover {
+            color: rgb(255, 238, 0);
+        }
+
+        btn {
+            font-family: "Anton", sans-serif;
+            color: rgba(255, 255, 255, 0.829);
+            margin-top: 10px;
+        }
+
+        btn a {
+            padding: 18px;
+            padding-left: 45px;
+            padding-right: 45px;
+            border: 2px solid rgba(255, 255, 255, 0.829);
+            border-radius: 40px;
+            text-decoration: none;
+            color: rgba(255, 255, 255, 0.829);
+        }
+
+        btn a:hover {
+            background: orange;
+            border: 2px solid orange;
+            transition: 0.4s;
+        }
+
+        .section {
+            height: 80vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 40px;
+            text-align: center;
+
+        }
+
+        .parallax {
+            background-image: url(Untitled\ design.png);
+            background-size: cover;
+            background-attachment: fixed;
+            color: black;
+            font-family: Georgia, 'Times New Roman', Times, serifs;
+            color: rgba(255, 255, 255, 0.829)
+        }
+
+        #hero {
+            padding: 10%;
+            margin: 10px;
+        }
+
+        #hero p {
+            font-size: small;
+        }
+
+
+        #hero9 {
+            color: whitesmoke;
+        }
+
+        .section {
+            background-color: rgb(201, 169, 152);
+        }
+
+        #section {
+            height: 200px;
+            background: rgb(211, 180, 163);
+            text-align: center;
+            padding: 20px;
+        }
+
+        #hero3 {
+            background: rgb(201, 169, 152);
+            padding: 30px;
+            margin-left: auto;
+            margin-right: auto;
+            text-align: center;
+            color: rgb(255, 255, 254);
+
+        }
+
+        #hero3 h4 {
+            width: 67%;
+            margin-left: auto;
+            margin-right: auto;
+            font-family: "Anton", sans-serif;
+            color: rgb(255, 255, 254);
+        }
+
+        #hero3 h1 {
+            width: 70%;
+            margin-left: auto;
+            margin-right: auto;
+            font-family: "Anton", sans-serif;
+            font-style: unset;
+            color: rgb(255, 255, 254);
+            font-size: 31px;
+        }
+
+        #hero3 h3 {
+            width: 70%;
+            margin-left: auto;
+            margin-right: auto;
+            font-family: "Anton", sans-serif;
+            font-size: 20px;
+        }
+
+        .sections {
+            height: 80vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 20px;
+            text-align: center;
+            width: 80%;
+            margin-left: auto;
+            margin-right: auto;
+
+        }
+
+        .parallaxs {
+            background-image: url(Untitled\ design1.png);
+            background-size: cover;
+            background-attachment: fixed;
+            color: black;
+            font-family: Georgia, 'Times New Roman', Times, serifs;
+            color: rgba(255, 255, 255, 0.829)
+        }
+
+        #space {
+            background: rgb(201, 169, 152);
+            padding: 20px;
+        }
+
+        #line {
+            border-right: 2px solid rgba(255, 255, 255, 0.829);
+            width: 50%;
+            height: 100px;
+        }
+
+        #hero2 {
+            text-align: center;
+        }
+
+        #hero2 h1 {
+            font-size: 80px;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            color: rgb(255, 255, 254);
+        }
+
+        #hero2 h4 {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: rgb(255, 255, 254);
+        }
+
+        #hero5 {
+            display: flex;
+            justify-content: center;
+
+        }
+
+        #hero5 #left {
+            width: 45%;
+        }
+
+        #hero5 #right {
+            width: 45%;
+        }
+
+        @media (min-width: 1201px) {
+            header {
+                width: 85%;
+                margin: 0 auto;
+            }
+        }
+
+        @media (max-width: 1200px) {
+            header {
+                width: 100%;
+                padding: 20px 5%;
+            }
+
+            header img {
+                margin-right: 50px;
+            }
+
+            #hero3 h1 {
+                font-size: 26px;
+                width: 85%;
+            }
+
+            #hero5 #left,
+            #hero5 #right {
+                width: 48%;
+            }
+        }
+
+        @media (max-width: 991px) {
+            header {
+                flex-direction: column;
+                align-items: center;
+                gap: 15px;
+            }
+
+            header img {
+                margin-right: 0;
+                max-width: 150px;
+            }
+
+            #navbar {
+                margin: 10px 0;
+            }
+
+            #hero5 {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            #hero5 #left,
+            #hero5 #right {
+                width: 95%;
+                text-align: center;
+            }
+
+            #hero5 #right img {
+                margin-top: 30px;
+                border-radius: 15px;
+            }
+
+            #hero3 h1 {
+                font-size: 22px;
+                width: 95%;
+            }
+
+            .section,
+            .sections {
+                height: 60vh;
+                font-size: 25px;
+            }
+        }
+
+        @media (max-width: 767px) {
+            #hero2 h1 {
+                font-size: 50px;
+            }
+
+            #navbar a {
+                padding: 8px;
+                font-size: 13px;
+            }
+
+            btn a {
+                padding: 12px 25px;
+                font-size: 12px;
+            }
+
+            .parallax,
+            .parallaxs {
+                background-attachment: scroll;
+            }
+
+            #line {
+                width: 100%;
+                border-right: none;
+                border-bottom: 2px solid white;
+                height: 1px;
+            }
+        }
+
+        @media (max-width: 480px) {
+
+            #hero3 h1,
+            #hero1 h1 {
+                font-size: 18px;
+                line-height: 1.4;
+                width: 100%;
+            }
+
+            #hero3 h3 {
+                font-size: 14px;
+                width: 100%;
+            }
+
+            #hero5 #left h2 {
+                font-size: 18px;
+            }
+
+            #hero5 #left h3 {
+                font-size: 14px;
+            }
+
+            #navbar {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            #navbar a {
+                width: 45%;
+                text-align: center;
+                font-size: 12px;
+            }
+
+            btn {
+                width: 70%;
+                text-align: center;
+            }
+
+            btn a {
+                display: block;
+                width: 100%;
+                padding: 10px;
+            }
+
+            .section h1 {
+                font-size: 30px;
+            }
+        }
+
+        footer {
+            background: rgb(211, 180, 163);
+            border-top: 1px solid rgba(161, 160, 159, 0.829);
+            align-items: center;
+            text-align: center;
+            padding: 5px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: rgb(255, 255, 254);
+        }
+
+        #section img {
+            margin: 20px;
+        }
+
+        #tab a {
+            text-decoration: none;
+            padding: 5px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: rgb(255, 255, 254);
+        }
+
+        #tab a:hover {
+            color: rgb(233, 233, 19);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div id="navbar">
+            <a href="home.html" style="color: rgb(255, 238, 0);"><b>HOME </b></a>
+            <a href="MENU.html"><b>MENU </b></a>
+            <a href="ABOUT.html"><b>ABOUT </b></a>
+            <a href="CONTECT.html"><b>CONTECT</b></a>
+        </div>
+        <center><img src="logo-regular.png" alt=""></center>
+        <btn><a href="#"><b>M A K E &nbsp;&nbsp;&nbsp;R E S E R V A T I O N</b></a></btn>
+    </header>
+    <div data-aos="zoom-in" style="transition: 1.6s;">
+        <section class="section parallax">
+            <div id="hero9">
+                <h1>About Us</h1>
+                <p>We create exceptional egg-based dishes.</p>
+            </div>
+        </section>
+    </div>
+    <div id="hero3">
+        <h4><b>Our Story</b></h4>
+        <p><b>
+                <h1>Our restaurant was born out of a love for eggs and <br>A desire to share that passion with others.
+                    Our<br> founder, Jack bloom, has always been fascinated by<br> the versatility and nutrition of
+                    eggs, and he wanted<br> to create a restaurant that celebrated this<br> incredible ingredient</h1>
+            </b></p>
+        <b><span>
+                <h3>Donec ac rutrum libero, vitae gravida leo. Quisque in nulla purus. Nulla scelerisque neque turpis,
+                    ac sagittis lorem volutpat a. Sed sed neque massa. Mauris blandit accumsan semper. Vestibulum
+                    consectetur congue nunc. Proin blandit mauris nibh, ut ornare turpis gravida vel. Vivamus ac mi
+                    enim. Sed tincidunt quam ac risus egestas, ut ornare ex hendrerit</h3>
+            </span></b>
+    </div>
+    <div data-aos="zoom-in" style="transition: 1.6s;">
+        <section class="sections parallaxs">
+            <div id="hero1">
+                <h1>We believe that good food should be both <br> delicious and nutritious.</h1>
+            </div>
+        </section>
+    </div>
+    <div id="space">
+        <div id="line"></div>
+    </div>
+    <div id="hero2">
+        <h1>P h i l o s o p h y</h1>
+        <h4><b>Highest-quality ingredients only</h4>
+    </div>
+    <div id="hero5">
+        <div id="left">
+            <h2 style="color: white; font-family: Arial, Helvetica, sans-serif;    "><b>At our restaurant, we believe
+                    that eggs are one of the most versatile and delicious ingredients out there. That's why we've made
+                    it our mission to create exceptional egg-based dishes that showcase the incredible flavors and
+                    textures that eggs can offer.</b> </h2>
+
+            <h3 style="color: white;">Sed bibendum feugiat leo ut iaculis. Sed congue, dolor quis molestie viverra,
+                metus ante hendrerit libero, ac dictum augue purus sed metus. In tincidunt lectus vitae ex euismod
+                blandit. Donec pharetra, odio ut facilisis imperdiet, magna ex commodo nibh, in pharetra augue velit sed
+                leo. Nullam in iaculis erat, vitae suscipit odio. Mauris eu scelerisque nisi. Vestibulum orci urna,
+                sollicitudin nec aliquet in, lobortis nec urna.</h3>
+        </div>
+        <div id="right">
+            <div data-aos="zoom-in"><img src="about-01.jpg" alt="" width="100%"></div>
+        </div>
+    </div>
+    <br>
+    <br>
+    <br>
+    <br>
+    <div id="space">
+        <div id="line"></div>
+        <div id="hero3">
+            <h4><b>Our Mission</b></h4>
+            <p><b>
+                    <h1>Our goal is to create a dining experience that is both memorable and enjoyable. We want to share
+                        our love of eggs with the world, one delicious dish at a time. Thank you for choosing to dine
+                        with us and being a part of our philosophy.</h1>
+                </b></p>
+        </div>
+        <div id="section">
+            <img src="logo-regular.png" alt="">
+            <div id="tab">
+                <a href="#"><b>HOME</b></a>
+                <a href="#"><b>MENU</b></a>
+                <a href="#"><b>ABOUT</b></a>
+                <a href="#"><b>CONTECT</b></a>
+            </div>
+            <a href="#"><img src="social.png" alt="" width="30px"></a>
+            <a href="#"><img src="twitter.png" alt="" width="30px"></a>
+            <a href="#"><img src="instagram.png" alt="" width="35px"></a>
+        </div>
+        <footer>
+            <h4>Copyright © 2026 Eggcellent Restaurant | powered by Eggcellent Restaurant</h4>
+        </footer>
+
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+        <script>
+            AOS.init();
+        </script>
+</body>
+
+</html>

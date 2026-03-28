@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Eggcellent Restaurant</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: rgb(201, 169, 152);
+            color: white;
+            overflow-x: hidden;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 5%;
+            background: rgba(0, 0, 0, 0.1);
+        }
+
+        #navbar {
+            display: flex;
+        }
+
+        #navbar a {
+            text-decoration: none;
+            padding: 10px 15px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: rgba(255, 255, 255, 0.8);
+            transition: 0.3s;
+        }
+
+        #navbar a:hover {
+            color: rgb(255, 238, 0);
+            transform: scale(1.1);
+        }
+
+        btn a {
+            padding: 15px 30px;
+            border: 2px solid white;
+            border-radius: 40px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            transition: 0.4s;
+            display: inline-block;
+        }
+
+        btn a:hover {
+            background: orange;
+            border-color: orange;
+            box-shadow: 0px 5px 15px rgba(255, 165, 0, 0.4);
+        }
+
+        .parallax {
+            height: 60vh;
+            background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('Untitled design (4).png');
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .parallax h1 {
+            font-family: "Lobster", sans-serif;
+            font-size: 70px;
+            margin: 0;
+            text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+        }
+
+        .container {
+            display: flex;
+            padding: 80px 10%;
+            align-items: center;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        .left {
+            width: 50%;
+            padding-right: 40px;
+        }
+
+        .right {
+            width: 50%;
+        }
+
+        .left h2 {
+            font-family: Impact;
+            font-size: 40px;
+            letter-spacing: 2px;
+        }
+
+        .left p {
+            font-family: "Lobster", sans-serif;
+            line-height: 1.6;
+            font-size: 18px;
+        }
+
+
+        form {
+            display: flex;
+            flex-direction: column;
+            background: rgba(255, 255, 255, 0.15);
+            padding: 40px;
+            border-radius: 15px;
+            backdrop-filter: blur(5px);
+        }
+
+        input,
+        textarea {
+            margin-bottom: 20px;
+            padding: 15px;
+            border: none;
+            border-radius: 8px;
+            outline: none;
+            background: rgba(255, 255, 255, 0.9);
+        }
+
+        button {
+            padding: 15px;
+            border: none;
+            background: orange;
+            color: white;
+            cursor: pointer;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: darkorange;
+            transform: translateY(-3px);
+        }
+
+        .info span {
+            display: block;
+            font-size: 12px;
+            color: #eee;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        .hours p {
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 10px 0;
+        }
+
+        .closed span {
+            color: yellow;
+        }
+
+        #section-footer {
+            background: rgb(211, 180, 163);
+            text-align: center;
+            padding: 50px 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        #tab {
+            margin: 20px 0;
+        }
+
+        #tab a {
+            text-decoration: none;
+            padding: 10px 15px;
+            color: white;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        #tab a:hover {
+            color: yellow;
+        }
+
+        .icons img {
+            margin: 10px;
+            width: 35px;
+            transition: 0.3s;
+        }
+
+        footer {
+            background: rgba(0, 0, 0, 0.2);
+            padding: 20px;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        @media (max-width: 992px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+                gap: 20px;
+            }
+
+            .container {
+                flex-direction: column;
+                padding: 50px 5%;
+                text-align: center;
+            }
+
+            .left,
+            .right {
+                width: 100%;
+                padding: 0;
+            }
+
+            .left {
+                margin-bottom:
+                    40px;
+            }
+
+            .parallax h1 {
+                font-size: 50px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            #navbar {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            #navbar a {
+                font-size: 14px;
+                padding: 5px 10px;
+            }
+
+            btn a {
+                padding: 12px 20px;
+                font-size: 14px;
+            }
+
+            .parallax h1 {
+                font-size: 40px;
+            }
+
+            form {
+                padding: 20px;
+            }
+
+            .hours p {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div id="navbar">
+            <a href="home.html"><b>HOME</b></a>
+            <a href="MENU.html"><b>MENU</b></a>
+            <a href="ABOUT.html"><b>ABOUT</b></a>
+            <a href="CONTECT.html" style="color: rgb(255, 238, 0);"><b>CONTACT</b></a>
+        </div>
+        <img src="logo-regular.png" alt="Logo" width="150">
+        <btn><a href="#"><b>MAKE RESERVATION</b></a></btn>
+    </header>
+    <section class="parallax">
+        <h1>CONTACT US</h1>
+        <p>We create exceptional egg-based dishes.</p>
+    </section>
+    <div class="container">
+        <div class="left">
+            <h2>DROP US A LINE</h2>
+            <p>Aenean porta ligula at aliquet eleifend. Pellentesque ac velit ornare, scelerisque magna eu, tincidunt
+                odio.</p>
+        </div>
+        <div class="right">
+            <form>
+                <input type="text" placeholder="Name" required>
+                <input type="email" placeholder="Email" required>
+                <textarea placeholder="Message" rows="5"></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </div>
+    <div class="container" style="background: rgba(0,0,0,0.05);">
+        <div class="left">
+            <h2>CONTACT INFO</h2>
+            <div class="info">
+                <p><span>PHONE</span> (+92) 318 8974698</p>
+                <p><span>ADDRESS</span> Aptech Defence Center, Karachi 10160</p>
+            </div>
+            <hr style="opacity: 0.3; margin: 30px 0;">
+            <h3>OPENING HOURS</h3>
+            <div class="hours">
+                <p>Monday–Friday <span>9:00 AM - 05:00 PM</span></p>
+                <p>Saturday <span>Closed</span></p>
+                <p class="closed">Sunday <span>Closed</span></p>
+            </div>
+        </div>
+        <div class="right">
+            <iframe src="https://www.google.com/maps?q=pakistan,karachi,DHA PHASE2 aptech defence center&output=embed"
+                width="100%" height="350px"
+                style="border:0; border-radius:15px; box-shadow: 0px 10px 30px rgba(0,0,0,0.2);" loading="lazy">
+            </iframe>
+        </div>
+    </div>
+    <div id="section-footer">
+        <img src="logo-regular.png" alt="Logo" width="120">
+        <div id="tab">
+            <a href="home.html">HOME</a>
+            <a href="MENU.html">MENU</a>
+            <a href="ABOUT.html">ABOUT</a>
+            <a href="CONTECT.html">CONTACT</a>
+        </div>
+        <div class="icons">
+            <a href="#"><img src="social.png" alt="FB"></a>
+            <a href="#"><img src="twitter.png" alt="TW"></a>
+            <a href="#"><img src="instagram.png" alt="IG"></a>
+        </div>
+    </div>
+
+    <footer>
+        <h4>Copyright © 2026 Eggcellent Restaurant | Powered by Eggcellent Restaurant</h4>
+    </footer>
+
+</body>
+
+</html>

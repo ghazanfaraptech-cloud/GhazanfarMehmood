@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MENU</title>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: rgb(201, 169, 152);
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px;
+      width: 90%;
+    }
+
+    header img {
+      margin-right: 120px;
+    }
+
+    #navbar {
+      display: flex;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    #navbar a {
+      text-decoration: none;
+      padding: 10px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: rgba(255, 255, 255, 0.829)
+    }
+
+    #navbar a:hover {
+      color: rgb(255, 238, 0);
+    }
+
+    btn {
+      font-family: "Anton", sans-serif;
+      color: rgba(255, 255, 255, 0.829);
+      margin-top: 10px;
+    }
+
+    btn a {
+      padding: 18px;
+      padding-left: 45px;
+      padding-right: 45px;
+      border: 2px solid rgba(255, 255, 255, 0.829);
+      border-radius: 40px;
+      text-decoration: none;
+      color: rgba(255, 255, 255, 0.829);
+    }
+
+    btn a:hover {
+      background: orange;
+      border: 2px solid orange;
+      transition: 0.4s;
+    }
+
+    .section {
+      height: 80vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 40px;
+
+    }
+
+    .parallax {
+      background-image: url(duni2.jpg);
+      background-size: cover;
+      background-attachment: fixed;
+      color: white;
+      font-family: 'Courier New', Courier, monospace;
+      margin: 2px;
+
+    }
+
+    .section {
+      background-color: rgb(201, 169, 152);
+    }
+
+
+
+    .row {
+      display: flex;
+      align-items: center;
+      /* vertical center */
+    }
+
+    .col {
+      width: 50%;
+      padding: 10px;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    #space {
+      background: rgb(201, 169, 152);
+      padding: 20px;
+    }
+
+    .line {
+      border-right: 2px solid rgba(255, 255, 255, 0.829);
+      width: 50%;
+      height: 100px;
+    }
+
+    #hero1 {
+      color: rgba(255, 255, 255, 0.829);
+      align-items: center;
+      text-align: center;
+    }
+
+    #hero1 h1 {
+      font-size: 80px;
+      font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    }
+
+    #hero1 p {
+      font-size: 20px;
+      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    }
+
+    #section {
+      height: 200px;
+      background: rgb(211, 180, 163);
+      text-align: center;
+      padding: 20px;
+    }
+
+    footer {
+      background: rgb(211, 180, 163);
+      border-top: 1px solid rgba(161, 160, 159, 0.829);
+      align-items: center;
+      text-align: center;
+      padding: 5px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: rgb(255, 255, 254);
+    }
+
+    #section img {
+      margin: 20px;
+    }
+
+    #tab a {
+      text-decoration: none;
+      padding: 5px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: rgb(255, 255, 254);
+    }
+
+    #tab a:hover {
+      color: rgb(233, 233, 19);
+    }
+
+    @media (min-width: 1201px) {
+      header {
+        width: 85%;
+        margin: 0 auto;
+      }
+    }
+
+    @media (max-width: 1200px) {
+      header {
+        width: 100%;
+        padding: 20px 5%;
+      }
+
+      header img {
+        margin-right: 50px;
+      }
+
+      #hero1 h1,
+      #menu h1 {
+        font-size: 60px;
+      }
+    }
+
+    @media (max-width: 991px) {
+      header {
+        flex-direction: column;
+        text-align: center;
+        width: 100%;
+
+      }
+
+      header img {
+        margin: 15px 0;
+        max-width: 130px;
+      }
+
+      #navbar {
+        margin-bottom: 15px;
+      }
+
+      .card {
+        max-width: 90%;
+        margin: 10px auto;
+      }
+
+      .row {
+        flex-direction: column;
+      }
+    }
+
+    @media (max-width: 768px) {
+
+      #hero1 h1,
+      #menu h1 {
+        font-size: 40px;
+      }
+
+      #navbar a {
+        padding: 8px;
+        font-size: 13px;
+      }
+
+      btn a {
+        padding: 12px 25px;
+        font-size: 13px;
+      }
+
+      .card-title h5 {
+        float: none;
+        display: block;
+        margin: 10px 0 0 20px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      header img {
+        max-width: 120px;
+      }
+
+      #navbar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      #navbar a {
+        font-size: 12px;
+        width: 45%;
+        text-align: center;
+      }
+
+      .parallax h1 {
+        font-size: 28px;
+      }
+
+      .col-md-4 img {
+        width: 120px;
+        display: block;
+        margin: 0 auto;
+      }
+
+      .container {
+        flex-direction: column;
+        height: auto;
+      }
+
+      .left,
+      .right {
+        width: 100%;
+        padding: 15px;
+      }
+
+      .right {
+        height: 250px;
+      }
+    }
+
+    @media (max-width: 375px) {
+      #hero1 h1 {
+        font-size: 32px;
+      }
+
+      btn a {
+        padding: 10px 15px;
+        font-size: 11px;
+        width: 100%;
+        text-align: center;
+      }
+
+      .card-text {
+        font-size: 12px;
+      }
+
+      #navbar a {
+        width: 100%;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      }
+    }
+
+    @media (max-width: 1024px) {
+      .parallax {
+        background-attachment: scroll !important;
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div id="navbar">
+      <a href="home.html" style="color: rgb(255, 238, 0);"><b>HOME </b></a>
+      <a href="MENU.html"><b>MENU </b></a>
+      <a href="ABOUT.html"><b>ABOUT </b></a>
+      <a href="CONTECT.html"><b>CONTECT</b></a>
+    </div>
+    <center><img src="logo-regular.png" alt=""></center>
+    <btn><a href="#"><b>M A K E &nbsp;&nbsp;&nbsp;R E S E R V A T I O N</b></a></btn>
+  </header>
+  <section class="section parallax">
+    <h1>MENU.</h1>
+  </section>
+  <div class="row" style="justify-content: center;">
+    <div class="card mb-3" style="max-width: 45%;">
+      <div class="row g-0">
+        <div class="col-md-4" data-aos="flip-left">
+          <img src="image (110).jpg" class="img-fluid rounded-start" alt="..."
+            style="width: 150px; border-radius: 100px;">
+        </div>
+        <div class="col-md-8" data-aos="flip-left">
+          <div class="card-body">
+            <h5 class="card-title" style="margin: 20px; font-family: cursive; color:rgb(255, 238, 0);"><b>Deviled
+                Eggs</b>
+              <H5 style="float: right; color: rgb(255, 255, 255); margin-right: 40px;"><B>........................
+                  $18</B></H5>
+            </h5>
+            <p class="card-text" style="margin: 20px; font-family: cursive; color: rgb(255, 255, 255);">accumsan, purus,
+              nibh viverra, turpis, proin mi purus, cursus</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card mb-3" style="max-width: 45%;">
+      <div class="row g-0">
+        <div class="col-md-4" data-aos="flip-left">
+          <img src="image (108).jpg" class="img-fluid rounded-start" alt="..."
+            style="width: 150px; border-radius: 100px;">
+        </div>
+        <div class="col-md-8" data-aos="flip-left">
+          <div class="card-body">
+            <h5 class="card-title" style="margin: 20px; font-family: cursive; color:rgb(255, 238, 0);"><b>Egghead
+                Benedict</b>
+              <H5 style="float: right; color: rgb(255, 255, 255); margin-right: 40px;"><B>........................
+                  $17</B></H5>
+            </h5>
+            <p class="card-text" style="margin:20px; font-family: cursive; color: rgb(255, 255, 255);">fusce, vel augue,
+              facilisis, est malesuada, fermentum</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="row" style="justify-content: center;">
+    <div class="card mb-3" style="max-width: 45%;">
+      <div class="row g-0">
+        <div class="col-md-4" data-aos="flip-left">
+          <img src="image (109).jpg" class="img-fluid rounded-start" alt="..."
+            style="width: 150px; border-radius: 100px;">
+        </div>
+        <div class="col-md-8" data-aos="flip-left">
+          <div class="card-body">
+            <h5 class="card-title" style="margin: 20px; font-family: cursive; color:rgb(255, 238, 0);"><b>Omelette</b>
+              <H5 style="float: right; color: rgb(255, 255, 255); margin-right: 40px;"><B>........................
+                  $11</B></H5>
+            </h5>
+            <p class="card-text" style="margin: 20px; font-family: cursive; color: rgb(255, 255, 255);">purus, nibh
+              viverra, turpis, proin mi purus, cursus, accumsan</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card mb-3" style="max-width: 45%;">
+      <div class="row g-0">
+        <div class="col-md-4" data-aos="flip-left">
+          <img src="image (106).jpg" class="img-fluid rounded-start" alt="..."
+            style="width: 180px; border-radius: 100px;">
+        </div>
+        <div class="col-md-8" data-aos="flip-left">
+          <div class="card-body">
+            <h5 class="card-title" style="margin: 20px; font-family: cursive; color:rgb(255, 238, 0);"><b>Frittata
+                Frenzy</b>
+              <H5 style="float: right; color: rgb(255, 255, 255); margin-right: 40px;"><B>........................
+                  $19</B></H5>
+            </h5>
+            <p class="card-text" style="margin:20px; font-family: cursive; color: rgb(255, 255, 255);">euismod, ipsum
+              sed, porttitor euismod, dolor purus, commodo, nunc</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="row" style="justify-content: center;">
+    <div class="card mb-3" style="max-width: 45%;">
+      <div class="row g-0">
+        <div class="col-md-4" data-aos="flip-left">
+          <img src="image (107).jpg" class="img-fluid rounded-start" alt="..."
+            style="width: 150px; border-radius: 100px;">
+        </div>
+        <div class="col-md-8" data-aos="flip-left">
+          <div class="card-body">
+            <h5 class="card-title" style="margin: 20px; font-family: cursive; color:rgb(255, 238, 0);"><b>Deviled
+                EggsHuevos Rancheros</b>
+              <H5 style="float: right; color: rgb(255, 255, 255); margin-right: 40px;"><B>........................
+                  $21</B></H5>
+            </h5>
+            <p class="card-text" style="margin: 20px; font-family: cursive; color: rgb(255, 255, 255);">nibh viverra,
+              turpis, proin mi purus, cursus, accumsan</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card mb-3" style="max-width: 45%;">
+      <div class="row g-0">
+        <div class="col-md-4" data-aos="flip-left">
+          <img src="image (105).jpg" class="img-fluid rounded-start" alt="..."
+            style="width: 150px; border-radius: 100px;">
+        </div>
+        <div class="col-md-8" data-aos="flip-left">
+          <div class="card-body">
+            <h5 class="card-title" style="margin: 20px; font-family: cursive; color:rgb(255, 238, 0);"><b>Sunny Side Up
+                Delight</b>
+              <H5 style="float: right; color: rgb(255, 255, 255); margin-right: 40px;"><B>........................
+                  $15</B></H5>
+            </h5>
+            <p class="card-text" style="margin:20px; font-family: cursive; color: rgb(255, 255, 255);">nunc tristique,
+              enim, commodo, hendrerit, quis tortor</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="row" style="justify-content: center;">
+    <div class="card mb-3" style="max-width: 45%;">
+      <div class="row g-0">
+        <div class="col-md-4" data-aos="flip-left">
+          <img src="image (102).jpg" class="img-fluid rounded-start" alt="..."
+            style="width: 150px; border-radius: 100px;">
+        </div>
+        <div class="col-md-8" data-aos="flip-left">
+          <div class="card-body">
+            <h5 class="card-title" style="margin: 20px; font-family: cursive; color:rgb(255, 238, 0);"><b>Scotch
+                Eggs</b>
+              <H5 style="float: right; color: rgb(255, 255, 255); margin-right: 40px;"><B>........................
+                  $18</B></H5>
+            </h5>
+            <p class="card-text" style="margin: 20px; font-family: cursive; color: rgb(255, 255, 255);">viverra, turpis,
+              proin mi purus, cursus, accumsan, purus, nibh</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card mb-3" style="max-width: 45%;">
+      <div class="row g-0">
+        <div class="col-md-4" data-aos="flip-left">
+          <img src="image (104).jpg" class="img-fluid rounded-start" alt="..."
+            style="width: 150px; border-radius: 100px;">
+        </div>
+        <div class="col-md-8" data-aos="flip-left">
+          <div class="card-body">
+            <h5 class="card-title" style="margin: 20px; font-family: cursive; color:rgb(255, 238, 0);"><b>Eggciting
+                Crepes</b>
+              <H5 style="float: right; color: rgb(255, 255, 255); margin-right: 40px;"><B>........................
+                  $17</B></H5>
+            </h5>
+            <p class="card-text" style="margin:20px; font-family: cursive; color: rgb(255, 255, 255);">quis tortor, nunc
+              tristique, enim, commodo, hendrerit</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="row" style="justify-content: center;">
+    <div class="card mb-3" style="max-width: 45%;">
+      <div class="row g-0">
+        <div class="col-md-4" data-aos="flip-left">
+          <img src="image (101).jpg" class="img-fluid rounded-start" alt="..."
+            style="width: 150px; border-radius: 100px;">
+        </div>
+        <div class="col-md-8" data-aos="flip-left">
+          <div class="card-body">
+            <h5 class="card-title" style="margin: 20px; font-family: cursive; color:rgb(255, 238, 0);"><b>Shakshuka</b>
+              <H5 style="float: right; color: rgb(255, 255, 255); margin-right: 40px;"><B>........................
+                  $18</B></H5>
+            </h5>
+            <p class="card-text" style="margin: 20px; font-family: cursive; color: rgb(255, 255, 255);">turpis, proin mi
+              purus, cursus, accumsan, purus, nibh</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card mb-3" style="max-width: 45%;">
+      <div class="row g-0">
+        <div class="col-md-4" data-aos="flip-left">
+          <img src="image (103).jpg" class="img-fluid rounded-start" alt="..."
+            style="width: 150px; border-radius: 100px;">
+        </div>
+        <div class="col-md-8" data-aos="flip-left">
+          <div class="card-body">
+            <h5 class="card-title" style="margin: 20px; font-family: cursive; color:rgb(255, 238, 0);"><b>turpis, proin
+                mi purus, cursus, accumsan, purus, nibh</b>
+              <H5 style="float: right; color: rgb(255, 255, 255); margin-right: 40px;"><B>........................
+                  $17</B></H5>
+            </h5>
+            <p class="card-text" style="margin:20px; font-family: cursive; color: rgb(255, 255, 255);">fusce, vel augue,
+              facilisis, est malesuada, fermentum</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div id="space">
+    <div class="line"></div>
+  </div>
+  <div id="hero1">
+    <h1>R e s e r v a t i o n s</h1>
+    <p><b>Book your table online now</b></p>
+  </div>
+  <div id="section">
+    <img src="logo-regular.png" alt="">
+    <div id="tab">
+      <a href="#"><b>HOME</b></a>
+      <a href="#"><b>MENU</b></a>
+      <a href="#"><b>ABOUT</b></a>
+      <a href="#"><b>CONTECT</b></a>
+    </div>
+    <a href="#"><img src="social.png" alt="" width="30px"></a>
+    <a href="#"><img src="twitter.png" alt="" width="30px"></a>
+    <a href="#"><img src="instagram.png" alt="" width="35px"></a>
+  </div>
+  <footer>
+    <h4>Copyright © 2026 Eggcellent Restaurant | powered by Eggcellent Restaurant</h4>
+  </footer>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+
+</html>
